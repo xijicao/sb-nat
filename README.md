@@ -72,12 +72,10 @@ apk add --no-cache curl ca-certificates
 下载并运行：
 
 ```sh
-curl -fsSL https://raw.githubusercontent.com/xijicao/alpine-nat-singbox-installer/main/install.sh -o install.sh
+curl -fsSL https://raw.githubusercontent.com/xijicao/sb-nat/main/install.sh -o install.sh
 chmod +x install.sh
 sh install.sh
 ```
-
-上传到你自己的 GitHub 后，把 `YOUR_NAME` 换成你的用户名。
 
 ## 安装问题说明
 
